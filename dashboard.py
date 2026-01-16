@@ -122,7 +122,7 @@ colP1, colP2, colP3 = st.columns(3)
 
 mood_input = colP1.slider("Mood for tomorrow (1–5)", 1, 5, 3)
 sleep_input = colP2.slider("Sleep Hours expected", 1, 12, 7)
-screen_input = colP3.slider("Screen Time expected (hrs)", 0, 12, 4)
+screen_input = colP3.slider("Screen Time expected (hrs)", 0, 15, 4)
 
 prediction = model.predict([[mood_input, sleep_input, screen_input]])[0]
 prediction = round(float(prediction), 2)

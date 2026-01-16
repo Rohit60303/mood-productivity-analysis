@@ -36,7 +36,7 @@ print(df.head())
 print("\nCorrelation Matrix:")
 print(df[["Mood (1–5)", "Sleep Hours", "Steps", "Screen_Time_Hours", "Productivity_Hours"]].corr())
 
-sns.scatterplot(x="Mood (1–5)", y="Productivity_Hours", data=df)
+sns.scatterplot(x="Mood (1–5)", y="Productivity Hours", data=df)
 plt.title("Mood vs Productivity")
 plt.show()
 
@@ -45,19 +45,19 @@ sns.heatmap(df.corr(), annot=True, cmap="coolwarm")
 plt.title("Correlation between Mood, Sleep, Screen Time & Productivity")
 plt.show()
 
-sns.scatterplot(x="Mood (1-5)", y="Productivity_Hours", data=df)
+sns.scatterplot(x="Mood (1–5)", y="Productivity Hours", data=df)
 plt.show()
 
-sns.scatterplot(x="Screen_Time", y="Productivity_Hours", data=df)
+sns.scatterplot(x="Screen Time", y="Productivity Hours", data=df)
 plt.show()
 
-sns.scatterplot(x="Sleep_Hours", y="Mood (1-5)", data=df)
+sns.scatterplot(x="Sleep Hours", y="Mood (1–5)", data=df)
 plt.show()
 
 from sklearn.linear_model import LinearRegression
 
-X = df[['Mood (1-5)', 'Sleep_Hours', 'Screen_Time']]
-y = df['Productivity_Hours']
+X = df[['Mood (1–5)', 'Sleep Hours', 'Screen Time']]
+y = df['Productivity Hours']
 
 model = LinearRegression()
 model.fit(X, y)
